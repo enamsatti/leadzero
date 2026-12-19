@@ -1,0 +1,20 @@
+# Lead Zero
+
+> Lead Zero is a clinical AI governance standard by Enam Satti. The clinician is the Originator and the patient is the reason.
+
+Lead Zero V3 is a working paper, not peer reviewed or prospectively validated, covering adult individual patient care only.
+
+## Authoritative source
+- Lead Zero V3 on SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7333438
+- DOI: 10.2139/ssrn.7333438
+- Lead Zero V2 on SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6679118
+- DOI: 10.2139/ssrn.6679118
+
+## Author
+- Enam Satti, MBBS, clinical AI safety architect, founder of AegisMD
+- ORCID: https://orcid.org/0009-0007-3666-617X
+- LinkedIn: https://www.linkedin.com/in/enam-satti-070a57352
+- Substack: https://substack.com/@enamsatti
+
+## Licence
+CC BY 4.0, free to use and adapt with attribution to Enam Satti, indicate changes, no endorsement implied.
