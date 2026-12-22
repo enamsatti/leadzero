@@ -52,7 +52,7 @@
       "honorificSuffix": "MBBS, MCCEE",
       "jobTitle": "Clinical AI safety architect",
       "email": "mailto:enam.satti@outlook.com",
-      "description": "Author of the Lead Zero Standard and founder of AegisMD, a separate clinical AI safety assessment service.",
+      "description": "Author of the Lead Zero Standard and founder of AegisMD. AegisMD does not currently assess systems against Lead Zero; if that changes, AegisMD may benefit from future updates to Lead Zero V3.",
       "identifier": {
         "@type": "PropertyValue",
         "propertyID": "ORCID",
@@ -120,7 +120,7 @@
         {
           "@type": "Question",
           "name": "How does Lead Zero relate to AegisMD?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Lead Zero is the standard. AegisMD is the separate clinical AI safety assessment service founded by Enam Satti. The interest is disclosed on this site so the standard can be judged with that relationship in view." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Lead Zero is the standard, authored by Enam Satti, who also founded AegisMD. AegisMD does not currently assess systems against Lead Zero. If that changes, AegisMD may benefit from future updates to Lead Zero V3, so the interest is disclosed on this site for readers to weigh." }
         },
         {
           "@type": "Question",
@@ -419,7 +419,7 @@ footer .wordmark small{color:var(--on-green-muted)}
       <a href="#cycle">0–1–0</a>
       <a href="#versions">Version status</a>
       <a href="#origin">Origin</a>
-      <a href="#faq">FAQ</a>
+      <a href="#phase-0">Phase 0</a>        <a href="#faq">FAQ</a>
       <a class="cta" href="#contact">Contact</a>
     </nav>
   </div>
@@ -698,7 +698,7 @@ footer .wordmark small{color:var(--on-green-muted)}
     </div>
   </section>
 
-  <!-- AUTHOR + DISCLOSURE -->
+  <!-- PHASE 0 SIMULATION --> <section id="phase-0" aria-labelledby="phase-0-title">   <div class="wrap">     <p class="sec-label">Phase 0 simulation</p>     <h2 class="title" id="phase-0-title">Test the workflow before it touches a patient.</h2>     <p class="lede">Phase 0 is a simulation stage for Lead Zero V3: run the complete 0–1–0 cycle on synthetic or historical, de-identified cases, with no live patient impact, before any clinical pilot. It checks whether the clinician really originates the clinical question, whether the system stays inside its stated role, and whether the record can prove both afterwards.</p>     <div class="who-grid">       <div class="who"><h3>1. Simulate</h3><p>Use scripted cases that include routine presentations, ambiguous data, missing information, and deliberate system errors. Record the clinician’s independent assessment before any AI output is shown.</p></div>       <div class="who"><h3>2. Stress the oversight</h3><p>Measure agreement, overrides, time pressure, and automation bias. A clinician who cannot explain, challenge, or stop the output is not providing meaningful oversight, however the interface is labelled.</p></div>       <div class="who"><h3>3. Audit the record</h3><p>Reconstruct each case from the log alone: who originated what, what the system returned, what changed, and who signed. If the record cannot answer those questions, Phase 0 has not passed.</p></div>     </div>     <p><strong>Pass condition:</strong> no simulated case proceeds on AI output alone; every disagreement is visible and resolvable; and the audit trail is complete enough for an independent reviewer. Anything less is a finding to fix, not a pilot to start. <a href="/phase-0-simulation.html">Read the Phase 0 simulation protocol summary</a>.</p>     <h3>Author crosswalk</h3>     <p>How the author’s terms map to observable tests and evidence, so readers do not have to take the vocabulary on trust:</p>     <div class="who-grid">       <div class="who"><h3>Originator</h3><p><strong>Test:</strong> the clinician records an independent view before seeing AI output. <strong>Evidence:</strong> timestamped pre-AI entry in the case log.</p></div>       <div class="who"><h3>Meaningful oversight</h3><p><strong>Test:</strong> the clinician can explain, override, or halt the output under realistic time pressure. <strong>Evidence:</strong> override and halt rates, with reasons, from Phase 0.</p></div>       <div class="who"><h3>Accountable sign-off</h3><p><strong>Test:</strong> a named clinician signs the final decision and its basis. <strong>Evidence:</strong> signed record distinguishing clinician judgement from system output.</p></div>     </div>     <details>       <summary>What counts as meaningful oversight?</summary>       <div class="faq-body"><p>Oversight is meaningful only when the clinician has the information, time, competence, and authority to change the outcome — and demonstrably does so when the system is wrong. Ask: Is an independent assessment captured first? Can the clinician see the inputs and uncertainty behind an output? Is overriding as easy as accepting? Are overrides reviewed without penalty? If any answer is no, “human in the loop” is a description of staffing, not of control.</p></div>     </details>     <details>       <summary>How does Phase 0 expose automation bias?</summary>       <div class="faq-body"><p>By seeding cases where the system is confidently wrong, incomplete, or answering a different question from the one asked, then comparing the clinician’s pre-AI and post-AI assessments. Warning signs include agreement rising when output is formatted authoritatively, faster acceptance under time pressure, and overrides falling as familiarity grows. Phase 0 reports these rates openly rather than treating agreement as accuracy.</p></div>     </details>     <details>       <summary>Questions to ask any vendor</summary>       <div class="faq-body"><ul><li>Show us, in the log, where the clinician’s independent assessment is recorded before AI output appears.</li><li>What happens when the clinician disagrees — how many steps, and is the disagreement preserved?</li><li>Which errors did your own simulation seed, and what were the override and halt rates?</li><li>Can an independent reviewer reconstruct who originated, changed, and signed each decision?</li><li>What changes between model or prompt versions, and how are we notified before they reach clinicians?</li><li>Who is accountable when a clinician follows a wrong output that the interface made hard to challenge?</li></ul></div>     </details>     <p class="meta">Phase 0 simulation summary last updated 22 December 2026.</p>   </div> </section>  <!-- AUTHOR + DISCLOSURE -->
   <section id="author" aria-labelledby="author-title" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head">
@@ -724,8 +724,8 @@ footer .wordmark small{color:var(--on-green-muted)}
           <div class="role">Disclosure of interest</div>
           <h3>Lead Zero and AegisMD</h3>
           <p class="cred" style="color:inherit;opacity:.75">Read this before citing either</p>
-          <p><strong>Enam Satti writes Lead Zero and is the founder of AegisMD.</strong> AegisMD is a separate clinical AI safety assessment service.</p>
-          <p>That relationship is disclosed here so readers can weigh the standard with full knowledge of its author's commercial interest. Lead Zero is the standard; AegisMD is the separate assessment service. The two are kept distinct on this site deliberately.</p>
+          <p><strong>Enam Satti writes Lead Zero and is the founder of AegisMD.</strong> AegisMD does not currently assess systems against Lead Zero. If that changes, AegisMD may benefit from future updates to Lead Zero V3.</p>
+          <p>That relationship is disclosed here so readers can weigh the standard with full knowledge of its author's commercial interest. Lead Zero is the standard. AegisMD does not currently assess systems against it, and the two are kept distinct on this site deliberately.</p>
         </article>
       </div>
     </div>
@@ -762,7 +762,7 @@ footer .wordmark small{color:var(--on-green-muted)}
           <p>Critique and proposals are welcome through the <a href="#contact">contact section</a> below. Future versions will be <strong>numbered and dated</strong>, and earlier versions will remain citable, so a reference to Lead Zero always points to a fixed text.</p>
         </article>
       </div>
-      <p class="gov-updated"><span class="mono">Last updated</span> 18 December 2026</p>
+      <p class="gov-updated"><span class="mono">Last updated</span> 22 December 2026</p>
     </div>
   </section>
 
@@ -841,11 +841,11 @@ footer .wordmark small{color:var(--on-green-muted)}
         <a href="#versions">Version status</a>
         <a href="#origin">Origin</a>
         <a href="#governance">Governance &amp; use</a>
-        <a href="#faq">FAQ</a>
+        <a href="#phase-0">Phase 0</a>        <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
-    <p class="foot-legal">Lead Zero Standard V3 is a working paper by Enam Satti, MBBS, MCCEE. It is not peer reviewed or prospectively validated, and its scope is adult individual patient care. The standard's text is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" style="color:var(--on-green);text-decoration-color:rgba(255,255,255,.4);text-underline-offset:3px">CC BY 4.0</a> — free to use and adapt with attribution. Enam Satti is founder of AegisMD, a separate clinical AI safety assessment service; that interest is disclosed above. Nothing on this site claims UN adoption or endorsement of Lead Zero.</p>
+    <p class="foot-legal">Lead Zero Standard V3 is a working paper by Enam Satti, MBBS, MCCEE. It is not peer reviewed or prospectively validated, and its scope is adult individual patient care. The standard's text is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" style="color:var(--on-green);text-decoration-color:rgba(255,255,255,.4);text-underline-offset:3px">CC BY 4.0</a> — free to use and adapt with attribution. Enam Satti is founder of AegisMD. AegisMD does not currently assess systems against Lead Zero; if that changes, AegisMD may benefit from future updates to Lead Zero V3. That interest is disclosed above. Nothing on this site claims UN adoption or endorsement of Lead Zero.</p>
   </div>
 </footer>
 
