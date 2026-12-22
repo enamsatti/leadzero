@@ -4,17 +4,26 @@
 
 Lead Zero V3 is a working paper, not peer reviewed or prospectively validated, covering adult individual patient care only.
 
+Last updated: 22 December 2026.
+
 ## Authoritative source
 - Lead Zero V3 on SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7333438
 - DOI: 10.2139/ssrn.7333438
 - Lead Zero V2 on SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6679118
 - DOI: 10.2139/ssrn.6679118
 
+## Phase 0 simulation
+Phase 0 is the simulation stage for Lead Zero V3: run the complete 0-1-0 cycle on synthetic or historical, de-identified cases with no live patient impact before any clinical pilot. The clinician records an independent assessment before AI output is shown; seeded errors test meaningful oversight and automation bias; and an independent reviewer must be able to reconstruct who originated, changed, overrode, halted, and signed each decision from the log alone.
+- Protocol summary: https://leadzero.org/phase-0-simulation.html
+
 ## Author
 - Enam Satti, MBBS, clinical AI safety architect, founder of AegisMD
 - ORCID: https://orcid.org/0009-0007-3666-617X
 - LinkedIn: https://www.linkedin.com/in/enam-satti-070a57352
 - Substack: https://substack.com/@enamsatti
+
+## Disclosure
+Enam Satti is the author of Lead Zero and the founder of AegisMD. AegisMD does not currently assess systems against Lead Zero. If that changes, AegisMD may benefit from future updates to Lead Zero V3, so this interest is disclosed for readers to weigh.
 
 ## Licence
 CC BY 4.0, free to use and adapt with attribution to Enam Satti, indicate changes, no endorsement implied.
