@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Phase 0 Simulation Protocol | Lead Zero</title>
+<meta name="description" content="Phase 0 simulation protocol summary for Lead Zero V3: test meaningful oversight, automation bias, and the audit record before any clinical pilot.">
+<meta name="author" content="Enam Satti">
+<link rel="canonical" href="https://leadzero.org/phase-0-simulation.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Phase 0 Simulation Protocol | Lead Zero">
+<meta property="og:description" content="Test the workflow before it touches a patient: the Lead Zero Phase 0 simulation protocol summary.">
+<meta property="og:url" content="https://leadzero.org/phase-0-simulation.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Phase 0 Simulation Protocol","author":{"@type":"Person","name":"Enam Satti"},"dateModified":"2026-12-22","url":"https://leadzero.org/phase-0-simulation.html"}</script>
+<style>body{margin:0;font-family:Georgia,'Times New Roman',serif;color:#14201c;background:#f7f5ef;line-height:1.65}main{max-width:820px;margin:0 auto;padding:48px 24px 80px}a{color:#0e3b2c}h1{font-size:2.6rem;line-height:1.1}h2{margin-top:2.2em}.label{text-transform:uppercase;letter-spacing:.14em;font-family:Arial,sans-serif;font-size:.78rem;color:#0e3b2c}details{border-top:1px solid #c9c2b2;padding:16px 0}summary{cursor:pointer;font-weight:bold}footer{border-top:1px solid #c9c2b2;margin-top:48px;padding-top:20px;font-size:.95rem}</style>
+</head>
+<body>
+<main>
+<p class="label">Lead Zero V3 · Phase 0 simulation</p>
+<h1>Test the workflow before it touches a patient.</h1>
+<p>Last updated 22 December 2026. Author: Enam Satti.</p>
+<p>Phase 0 is the simulation stage of Lead Zero V3. The complete 0–1–0 cycle is run on synthetic or historical, de-identified cases, with no live patient impact, before any clinical pilot. Its purpose is to discover whether oversight is real, whether automation bias is measurable, and whether the record can prove who did what.</p>
+<h2>Protocol summary</h2>
+<ol>
+<li><strong>Define the case set.</strong> Include routine presentations, ambiguous or missing data, out-of-scope requests, and cases seeded with deliberate system errors.</li>
+<li><strong>Capture the independent assessment first.</strong> The clinician records their view before any AI output is shown. This is the Originator test.</li>
+<li><strong>Run the system inside its stated role.</strong> Inputs, uncertainty, model or prompt version, and every output are logged.</li>
+<li><strong>Stress the oversight.</strong> Measure agreement, overrides, halts, time to decision, and behaviour under realistic time pressure.</li>
+<li><strong>Audit from the log alone.</strong> An independent reviewer reconstructs who originated, changed, overrode, halted, and signed each decision.</li>
+<li><strong>Publish the findings internally before proceeding.</strong> Failures are fixed and re-simulated; they are not carried silently into a pilot.</li>
+</ol>
+<h2>Pass condition</h2>
+<p>No simulated case proceeds on AI output alone; every disagreement is visible and resolvable; seeded errors are caught at a pre-agreed rate; and the audit trail is complete. If any condition fails, Phase 0 has produced a finding to fix, not a pilot to start.</p>
+<details><summary>What counts as meaningful oversight?</summary><p>The clinician must have the information, time, competence, and authority to change the outcome, and must demonstrably do so when the system is wrong. Overriding should be as easy as accepting, and overrides should be reviewed without penalty.</p></details>
+<details><summary>How is automation bias exposed?</summary><p>Seed confidently wrong, incomplete, or off-question outputs, then compare pre-AI and post-AI assessments. Rising agreement with authoritative formatting, faster acceptance under pressure, and falling overrides over time are warning signs.</p></details>
+<details><summary>Questions to ask any vendor</summary><ul><li>Where is the clinician’s independent assessment recorded before AI output appears?</li><li>How many steps does disagreement take, and is it preserved?</li><li>Which errors did your simulation seed, and what were the override and halt rates?</li><li>Can an independent reviewer reconstruct each decision from the log alone?</li><li>How are model or prompt changes versioned and communicated?</li></ul></details>
+<h2>Disclosure</h2>
+<p>Enam Satti is the author of Lead Zero and the founder of AegisMD. AegisMD does not currently assess systems against Lead Zero. If that changes, AegisMD may benefit from future updates to Lead Zero V3, so this interest is disclosed here for readers to weigh.</p>
+<footer><p><a href="/">Lead Zero home</a> · <a href="/#phase-0">Phase 0 on the homepage</a></p><p>Lead Zero V3 working paper. Phase 0 simulation summary, last updated 22 December 2026.</p></footer>
+</main>
+</body>
+</html>
