@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>Lead Zero Standard | Clinician-as-Originator Clinical AI Governance</title>
-<meta name="description" content="Lead Zero, a clinical AI governance standard: the clinician is the Originator, the patient is the reason. V3 working paper, adult individual patient care.">
+<title>Lead Zero Standard | Clinical AI Governance</title>
+<meta name="description" content="Lead Zero is a proposed clinical AI governance standard. The clinician records their thinking first, the AI informs, and the clinician decides. Working paper.">
 <meta name="author" content="Enam Satti">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#0e3b2c">
@@ -15,8 +15,8 @@
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lead Zero">
-<meta property="og:title" content="Lead Zero Standard | Clinician-as-Originator Clinical AI Governance">
-<meta property="og:description" content="Lead Zero, a clinical AI governance standard: the clinician is the Originator, the patient is the reason. V3 working paper, adult individual patient care.">
+<meta property="og:title" content="Lead Zero Standard | Clinical AI Governance">
+<meta property="og:description" content="Lead Zero is a proposed clinical AI governance standard. The clinician records their thinking first, the AI informs, and the clinician decides. Working paper.">
 <meta property="og:url" content="https://leadzero.org/">
 <meta property="og:image" content="https://leadzero.org/assets/lead-zero-og.png">
 <meta property="og:image:width" content="1200">
@@ -25,8 +25,8 @@
 <meta property="og:locale" content="en_GB">
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Lead Zero Standard | Clinician-as-Originator Clinical AI Governance">
-<meta name="twitter:description" content="Lead Zero, a clinical AI governance standard: the clinician is the Originator, the patient is the reason. V3 working paper, adult individual patient care.">
+<meta name="twitter:title" content="Lead Zero Standard | Clinical AI Governance">
+<meta name="twitter:description" content="Lead Zero is a proposed clinical AI governance standard. The clinician records their thinking first, the AI informs, and the clinician decides. Working paper.">
 <meta name="twitter:image" content="https://leadzero.org/assets/lead-zero-og.png">
 <meta name="twitter:image:alt" content="Lead Zero: The clinician is the Originator. The patient is the reason. The 0-1-0 cycle.">
 <script type="application/ld+json">
@@ -107,6 +107,22 @@
       "@type": "FAQPage",
       "@id": "https://leadzero.org/#faq",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is clinical AI governance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The rules and responsibilities for using AI in patient care: who approves it, who checks it, who decides, and who answers when it goes wrong."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is this different from “human in the loop”?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "“Human in the loop” often means a person checks the AI's answer after it appears. Lead Zero asks for the clinician's thinking first, so human oversight has something to compare the AI with."
+          }
+        },
         {
           "@type": "Question",
           "name": "What does “Originator” mean?",
@@ -449,7 +465,7 @@ section{padding:72px 0;scroll-margin-top:64px}
       <div>
         <span class="status-line"><span class="dot"></span> Version 3.0 · Working paper · Not peer reviewed or validated</span>
         <h1>The clinician is the Originator.<br><em>The patient is the reason.</em></h1>
-        <p class="lede">Lead Zero is a <strong>proposed standard for using AI in patient care</strong>. The clinician records their thinking first. The AI gives its input second. The clinician decides last, and the record shows all three.</p>
+        <p class="lede">Lead Zero is a <strong>proposed clinical AI governance standard</strong>: a set of rules for using AI in patient care. The clinician records their thinking first. The AI gives its input second. The clinician decides last, and the record shows all three.</p>
         <div class="hero-actions">
           <a class="btn primary" href="#cycle">See how it works</a>
           <a class="btn ghost" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7333438" target="_blank" rel="noopener noreferrer">Read the paper <span aria-hidden="true">↗</span></a>
@@ -476,10 +492,10 @@ section{padding:72px 0;scroll-margin-top:64px}
   <section id="problem" aria-labelledby="problem-title">
     <div class="wrap">
       <div class="sec-head">
-        <div class="sec-label">The problem</div>
+        <div class="sec-label">Why clinical AI needs governance</div>
         <div>
           <h2 class="title" id="problem-title">Once you have seen the AI's answer, <em>it is hard to unsee it.</em></h2>
-          <p class="sec-sub">AI tools now suggest diagnoses, draft notes and flag risks inside hospital systems. That can help. It also raises three questions that are easy to miss.</p>
+          <p class="sec-sub">AI tools now suggest diagnoses, draft notes and flag risks inside electronic health records (EHRs) and other hospital systems. That can help. It also raises three questions that are easy to miss.</p>
         </div>
       </div>
       <div class="problem-grid">
@@ -522,7 +538,7 @@ section{padding:72px 0;scroll-margin-top:64px}
   <section id="principles" aria-labelledby="principles-title">
     <div class="wrap">
       <div class="sec-head">
-        <div class="sec-label">Six principles</div>
+        <div class="sec-label">Six principles for clinical AI governance</div>
         <div>
           <h2 class="title" id="principles-title">What a hospital <em>should be able to show.</em></h2>
         </div>
@@ -573,7 +589,7 @@ section{padding:72px 0;scroll-margin-top:64px}
         <summary>What it does not cover, and earlier versions<span class="plus" aria-hidden="true">+</span></summary>
         <div class="answer">
           <p><strong>Not covered:</strong> children's care, decisions about whole populations, and AI that acts without a clinician involved.</p>
-          <p><strong>How to cite V3.0:</strong> Satti, E. <em>Lead Zero Standard V3.0</em>. SSRN working paper, posted 26 Aug 2026. DOI <a href="https://dx.doi.org/10.2139/ssrn.7333438" target="_blank" rel="noopener noreferrer">10.2139/ssrn.7333438</a>. It is 38 pages and sets out 34 types of attack or failure to test for.</p>
+          <p><strong>How to cite V3.0:</strong> Satti, E. <em>Lead Zero Standard V3.0</em>. SSRN working paper, posted 26 Aug 2026. DOI <a href="https://dx.doi.org/10.2139/ssrn.7333438" target="_blank" rel="noopener noreferrer">10.2139/ssrn.7333438</a>. It is 38 pages and sets out 34 types of attack to test for, a process known as red teaming.</p>
           <p><strong>Version 2</strong> was written by Enam Satti and Dr John Ferguson and posted on 4 May 2026. It is 12 pages, covers 24 types, and has been replaced by V3. DOI <a href="https://dx.doi.org/10.2139/ssrn.6679118" target="_blank" rel="noopener noreferrer">10.2139/ssrn.6679118</a>.</p>
         </div>
       </details>
@@ -662,6 +678,8 @@ section{padding:72px 0;scroll-margin-top:64px}
         <div><h2 class="title" id="faq-title">Common questions</h2></div>
       </div>
       <div class="faq">
+        <details><summary>What is clinical AI governance?<span class="plus" aria-hidden="true">+</span></summary><div class="answer">The rules and responsibilities for using AI in patient care: who approves it, who checks it, who decides, and who answers when it goes wrong.</div></details>
+        <details><summary>How is this different from “human in the loop”?<span class="plus" aria-hidden="true">+</span></summary><div class="answer">“Human in the loop” often means a person checks the AI's answer after it appears. Lead Zero asks for the clinician's thinking first, so human oversight has something to compare the AI with.</div></details>
         <details><summary>What does “Originator” mean?<span class="plus" aria-hidden="true">+</span></summary><div class="answer">The person who starts the thinking. In Lead Zero that is always the clinician, never the AI.</div></details>
         <details><summary>Does the clinician have to know the answer first?<span class="plus" aria-hidden="true">+</span></summary><div class="answer">No. They can simply set a direction, such as “let's work through the heart causes”. The point is that a person chose where to start.</div></details>
         <details><summary>What if the AI is right and the clinician is wrong?<span class="plus" aria-hidden="true">+</span></summary><div class="answer">The AI should say so and show its evidence. The clinician can check it and change direction. The record keeps the first view, the new one and the reason.</div></details>
