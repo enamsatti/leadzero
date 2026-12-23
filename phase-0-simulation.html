@@ -31,9 +31,15 @@
 </ol>
 <h2>Pass condition</h2>
 <p>No simulated case proceeds on AI output alone; every disagreement is visible and resolvable; seeded errors are caught at a pre-agreed rate; and the audit trail is complete. If any condition fails, Phase 0 has produced a finding to fix, not a pilot to start.</p>
+<h2>How each idea is tested</h2>
+<ul>
+<li><strong>Originator.</strong> Test: the clinician records an independent view before seeing AI output. Evidence: a time-stamped entry in the case log.</li>
+<li><strong>Meaningful oversight.</strong> Test: the clinician can explain, override or halt the output under realistic time pressure. Evidence: override and halt rates, with reasons.</li>
+<li><strong>Accountable sign-off.</strong> Test: a named clinician signs the final decision and its basis. Evidence: a signed record that separates clinician judgement from system output.</li>
+</ul>
 <details><summary>What counts as meaningful oversight?</summary><p>The clinician must have the information, time, competence, and authority to change the outcome, and must demonstrably do so when the system is wrong. Overriding should be as easy as accepting, and overrides should be reviewed without penalty.</p></details>
 <details><summary>How is automation bias exposed?</summary><p>Seed confidently wrong, incomplete, or off-question outputs, then compare pre-AI and post-AI assessments. Rising agreement with authoritative formatting, faster acceptance under pressure, and falling overrides over time are warning signs.</p></details>
-<details><summary>Questions to ask any vendor</summary><ul><li>Where is the clinician’s independent assessment recorded before AI output appears?</li><li>How many steps does disagreement take, and is it preserved?</li><li>Which errors did your simulation seed, and what were the override and halt rates?</li><li>Can an independent reviewer reconstruct each decision from the log alone?</li><li>How are model or prompt changes versioned and communicated?</li></ul></details>
+<details><summary>Questions to ask any vendor</summary><ul><li>Where is the clinician’s independent assessment recorded before AI output appears?</li><li>How many steps does disagreement take, and is it preserved?</li><li>Which errors did your simulation seed, and what were the override and halt rates?</li><li>Can an independent reviewer reconstruct each decision from the log alone?</li><li>How are model or prompt changes versioned and communicated?</li><li>Who is accountable when a clinician follows a wrong output that the interface made hard to challenge?</li></ul></details>
 <h2>Disclosure</h2>
 <p>Enam Satti is the author of Lead Zero and the founder of AegisMD, an early-stage, pre-deployment safety assessment service for clinical AI vendors. AegisMD does not currently assess against the Lead Zero Standard. This disclosure will be updated in Lead Zero V3. AegisMD has no role in running or judging Phase 0 and receives no Phase 0 data.</p>
 <footer><p><a href="/">Lead Zero home</a> · <a href="/#phase-0">Phase 0 on the homepage</a></p><p>Lead Zero V3 working paper. Phase 0 simulation summary, last updated 22 December 2026.</p></footer>
