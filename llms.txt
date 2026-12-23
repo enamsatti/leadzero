@@ -13,7 +13,7 @@ Last updated: 22 December 2026.
 - DOI: 10.2139/ssrn.6679118
 
 ## Phase 0 simulation
-Phase 0 is the simulation stage for Lead Zero V3: run the complete 0-1-0 cycle on synthetic or historical, de-identified cases with no live patient impact before any clinical pilot. The clinician records an independent assessment before AI output is shown; seeded errors test meaningful oversight and automation bias; and an independent reviewer must be able to reconstruct who originated, changed, overrode, halted, and signed each decision from the log alone.
+Phase 0 is the simulation stage for Lead Zero V3: run the complete 0-1-0 cycle on synthetic cases, with no real patients or patient data, before any clinical pilot. The clinician records an independent assessment before AI output is shown; seeded errors test meaningful oversight and automation bias; and an independent reviewer must be able to reconstruct who originated, changed, overrode, halted, and signed each decision from the log alone.
 - Protocol summary: https://leadzero.org/phase-0-simulation.html
 
 ## Author
