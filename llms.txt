@@ -23,7 +23,7 @@ Phase 0 is the simulation stage for Lead Zero V3: run the complete 0-1-0 cycle o
 - Substack: https://substack.com/@enamsatti
 
 ## Disclosure
-Enam Satti is the author of Lead Zero and the founder of AegisMD. AegisMD does not currently assess systems against Lead Zero. If that changes, AegisMD may benefit from future updates to Lead Zero V3, so this interest is disclosed for readers to weigh.
+Enam Satti is the author of Lead Zero and the founder of AegisMD, an early-stage, pre-deployment safety assessment service for clinical AI vendors. AegisMD does not currently assess against the Lead Zero Standard. This disclosure will be updated in Lead Zero V3. AegisMD has no role in running or judging Phase 0 and receives no Phase 0 data.
 
 ## Licence
 CC BY 4.0, free to use and adapt with attribution to Enam Satti, indicate changes, no endorsement implied.
